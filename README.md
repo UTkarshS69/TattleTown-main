@@ -69,8 +69,3 @@ public/                # icons and images
 2. Put your project settings in `src/lib/firebase.js`.
 3. Create a `.env` file containing `VITE_API_KEY` with your Firebase web API key.
 4. Run `npm install`, then `npm run dev`.
-
-## Known issues
-- `Login.jsx` and `Detail.jsx` import files through an absolute Windows path, so the app will not build on another computer until these are relative paths.
-- The blocked state is read with a misspelled name (`isReciverBlocked`), so blocking does not show in the interface.
-- Pop-up notifications do not appear, because the `Notification` component is never rendered.
